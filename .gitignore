@@ -47,3 +47,47 @@
 !VND7_seedlings/VND7xmCh-Tua5/MT_analysis.ipynb
 !VND7_seedlings/VND7xmCh-Tua5/imagej macro/MT_Band_Pattern_Analysis.ijm
 !VND7_seedlings/cellulose quantification/plot.ipynb
+
+# ---- Data read or written by the notebooks/scripts above ----
+# md_sim_aa_phytosterol-concentration-series: per-system extracted trajectory data
+!md_sim_aa_phytosterol-concentration-series/extracted_v2/*.npz
+
+# md_sim_cg_cesa8: analysis cache (current versions used by md_analysis.ipynb)
+!md_sim_cg_cesa8/cache_analysis/protein_pub_*_v1.npz
+!md_sim_cg_cesa8/cache_analysis/rmsd_*_stride5_v1.npz
+!md_sim_cg_cesa8/cache_analysis/protein_*_stride5_v1.npz
+!md_sim_cg_cesa8/cache_analysis/membrane_*_v4.npz
+!md_sim_cg_cesa8/cache_analysis/order_*_v5.npz
+!md_sim_cg_cesa8/cache_analysis/rdf_*_v4.npz
+!md_sim_cg_cesa8/cache_analysis/de_*_rep?_v1.npz
+!md_sim_cg_cesa8/cache_analysis/de_*_rep?_v2.npz
+# md_sim_cg_cesa8: PyLipID results (md_analysis_pylipid.ipynb)
+!md_sim_cg_cesa8/pylipid/results_nb/occupancy_all_runs.csv
+!md_sim_cg_cesa8/pylipid/results_nb/*/residues.csv
+
+# protoxylem_phenotyping
+!protoxylem_phenotyping/PV01-1_PX_phenotyping_data_clean.csv
+!protoxylem_phenotyping/PV01-1_root-measurements_clean.csv
+!protoxylem_phenotyping/srs_cell_wall_analysis/SRS_Results_*.csv
+!protoxylem_phenotyping/srs_cell_wall_analysis/2026-03-10_PXP_Raman_*_spectra.csv
+!protoxylem_phenotyping/sterol_quantification/sterol_quantification.csv
+!protoxylem_phenotyping/sterol_quantification/sterol_quantification_ug_per_g_DW.csv
+!protoxylem_phenotyping/stitching/analysis/root_measurements.csv
+
+# VND7_protoplasts
+!VND7_protoplasts/CTG_run_2026-09-10.csv
+!VND7_protoplasts/anepp/plate5_gp_per_well.csv
+!VND7_protoplasts/anepp/GUV_GPstats/cell_summary.csv
+!VND7_protoplasts/proto_drug_exp/scoring/band_summary.csv
+!VND7_protoplasts/proto_drug_exp/scoring/results.csv
+!VND7_protoplasts/proto_drug_exp/scoring/summary_by_condition.csv
+!VND7_protoplasts/proto_drug_exp/scoring/features.csv
+!VND7_protoplasts/proto_drug_exp/scoring/labels.csv
+!VND7_protoplasts/proto_drug_exp/scoring/review_order.csv
+!VND7_protoplasts/proto_drug_exp/scoring/figures/figure_data_per_replicate.csv
+
+# VND7_seedlings
+!VND7_seedlings/2026-10-02 VND7 CesA7-YFP/SMP_output2/CSC_density_per_roi_frame.csv
+!VND7_seedlings/VND7xmCh-Tua5/fluo_signal_MT.csv
+!VND7_seedlings/cellulose quantification/plate1_2026-09-28_long.csv
+!VND7_seedlings/cellulose quantification/plate2_2026-10-02_long.csv

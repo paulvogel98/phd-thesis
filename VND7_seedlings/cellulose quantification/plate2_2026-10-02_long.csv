@@ -1,0 +1,97 @@
+plate,date,well,row,column,content,sample_id,group,replicate,air_mg,std_nominal_ugml,std_actual_ugml,a620,cw_percent
+plate2,2026-10-02,A1,A,1,sample,1,-Dex,1,2.0,,,0.2383,14.14
+plate2,2026-10-02,A2,A,2,sample,1,-Dex,2,2.0,,,0.2287,13.13
+plate2,2026-10-02,A3,A,3,sample,2,-Dex,1,3.2,,,0.2804,11.60
+plate2,2026-10-02,A4,A,4,sample,2,-Dex,2,3.2,,,0.2823,11.73
+plate2,2026-10-02,A5,A,5,sample,3,-Dex,1,4.7,,,0.327,9.99
+plate2,2026-10-02,A6,A,6,sample,3,-Dex,2,4.7,,,0.3361,10.40
+plate2,2026-10-02,A7,A,7,sample,4,-Dex,1,5.4,,,0.3756,10.59
+plate2,2026-10-02,A8,A,8,sample,4,-Dex,2,5.4,,,0.3838,10.91
+plate2,2026-10-02,A9,A,9,sample,5,-Dex,1,5.7,,,0.419,11.63
+plate2,2026-10-02,A10,A,10,sample,5,-Dex,2,5.7,,,0.4185,11.62
+plate2,2026-10-02,A11,A,11,sample,6,-Dex,1,3.0,,,0.242,9.68
+plate2,2026-10-02,A12,A,12,sample,6,-Dex,2,3.0,,,0.2417,9.66
+plate2,2026-10-02,B1,B,1,sample,7,+Dex,1,3.7,,,0.4051,17.13
+plate2,2026-10-02,B2,B,2,sample,7,+Dex,2,3.7,,,0.4016,16.93
+plate2,2026-10-02,B3,B,3,sample,8,+Dex,1,4.0,,,0.4345,17.39
+plate2,2026-10-02,B4,B,4,sample,8,+Dex,2,4.0,,,0.4075,15.97
+plate2,2026-10-02,B5,B,5,sample,9,+Dex,1,4.1,,,0.366,13.45
+plate2,2026-10-02,B6,B,6,sample,9,+Dex,2,4.1,,,0.3894,14.65
+plate2,2026-10-02,B7,B,7,sample,10,+Dex,1,3.4,,,0.375,16.78
+plate2,2026-10-02,B8,B,8,sample,10,+Dex,2,3.4,,,0.4124,19.10
+plate2,2026-10-02,B9,B,9,sample,11,+Dex,1,4.4,,,0.401,14.21
+plate2,2026-10-02,B10,B,10,sample,11,+Dex,2,4.4,,,0.4147,14.87
+plate2,2026-10-02,B11,B,11,sample,12,+Dex,1,5.6,,,0.5241,15.79
+plate2,2026-10-02,B12,B,12,sample,12,+Dex,2,5.6,,,0.5241,15.79
+plate2,2026-10-02,C1,C,1,sample,13,+Dex 30uM CLPH,1,10.5,,,0.4129,6.19
+plate2,2026-10-02,C2,C,2,sample,13,+Dex 30uM CLPH,2,10.5,,,0.4265,6.47
+plate2,2026-10-02,C3,C,3,sample,14,+Dex 30uM CLPH,1,7.0,,,0.354,7.52
+plate2,2026-10-02,C4,C,4,sample,14,+Dex 30uM CLPH,2,7.0,,,0.3451,7.25
+plate2,2026-10-02,C5,C,5,sample,15,+Dex 30uM CLPH,1,3.2,,,0.2212,7.71
+plate2,2026-10-02,C6,C,6,sample,15,+Dex 30uM CLPH,2,3.2,,,0.1987,6.23
+plate2,2026-10-02,C7,C,7,sample,16,+Dex 30uM CLPH,1,3.2,,,0.2755,11.28
+plate2,2026-10-02,C8,C,8,sample,16,+Dex 30uM CLPH,2,3.2,,,0.2649,10.58
+plate2,2026-10-02,C9,C,9,sample,17,+Dex 30uM CLPH,1,3.4,,,0.2717,10.38
+plate2,2026-10-02,C10,C,10,sample,17,+Dex 30uM CLPH,2,3.4,,,0.2814,10.98
+plate2,2026-10-02,C11,C,11,sample,18,+Dex 30uM CLPH,1,6.4,,,0.3277,7.36
+plate2,2026-10-02,C12,C,12,sample,18,+Dex 30uM CLPH,2,6.4,,,0.3782,9.02
+plate2,2026-10-02,D1,D,1,sample,19,+Dex 60uM CLPH,1,5.7,,,0.3585,9.40
+plate2,2026-10-02,D2,D,2,sample,19,+Dex 60uM CLPH,2,5.7,,,0.3971,10.83
+plate2,2026-10-02,D3,D,3,sample,20,+Dex 60uM CLPH,1,6.3,,,0.3779,9.15
+plate2,2026-10-02,D4,D,4,sample,20,+Dex 60uM CLPH,2,6.3,,,0.3589,8.52
+plate2,2026-10-02,D5,D,5,sample,21,+Dex 60uM CLPH,1,5.2,,,0.2662,6.57
+plate2,2026-10-02,D6,D,6,sample,21,+Dex 60uM CLPH,2,5.2,,,0.29,7.53
+plate2,2026-10-02,D7,D,7,sample,22,+Dex 60uM CLPH,1,5.1,,,0.3631,10.70
+plate2,2026-10-02,D8,D,8,sample,22,+Dex 60uM CLPH,2,5.1,,,0.4419,13.95
+plate2,2026-10-02,D9,D,9,sample,23,+Dex 60uM CLPH,1,3.3,,,0.2524,9.47
+plate2,2026-10-02,D10,D,10,sample,23,+Dex 60uM CLPH,2,3.3,,,0.2407,8.72
+plate2,2026-10-02,D11,D,11,sample,24,+Dex 60uM CLPH,1,6.1,,,0.362,8.90
+plate2,2026-10-02,D12,D,12,sample,24,+Dex 60uM CLPH,2,6.1,,,0.276,5.94
+plate2,2026-10-02,E1,E,1,sample,25,+Dex 5uM BZ,1,5.4,,,0.4193,12.29
+plate2,2026-10-02,E2,E,2,sample,25,+Dex 5uM BZ,2,5.4,,,0.4695,14.25
+plate2,2026-10-02,E3,E,3,sample,26,+Dex 5uM BZ,1,5.8,,,0.5316,15.52
+plate2,2026-10-02,E4,E,4,sample,26,+Dex 5uM BZ,2,5.8,,,0.5104,14.75
+plate2,2026-10-02,E5,E,5,sample,27,+Dex 5uM BZ,1,4.4,,,0.3851,13.45
+plate2,2026-10-02,E6,E,6,sample,27,+Dex 5uM BZ,2,4.4,,,0.3914,13.75
+plate2,2026-10-02,E7,E,7,sample,28,+Dex 5uM BZ,1,7.0,,,0.6006,14.93
+plate2,2026-10-02,E8,E,8,sample,28,+Dex 5uM BZ,2,7.0,,,0.5492,13.39
+plate2,2026-10-02,E9,E,9,sample,29,+Dex 5uM BZ,1,4.4,,,0.4223,15.23
+plate2,2026-10-02,E10,E,10,sample,29,+Dex 5uM BZ,2,4.4,,,0.3742,12.93
+plate2,2026-10-02,E11,E,11,sample,30,+Dex 5uM BZ,1,7.1,,,0.6083,14.95
+plate2,2026-10-02,E12,E,12,sample,30,+Dex 5uM BZ,2,7.1,,,0.6478,16.12
+plate2,2026-10-02,F1,F,1,filter_paper,31,filter paper,1,9.2,,,0.9084,
+plate2,2026-10-02,F2,F,2,filter_paper,31,filter paper,2,9.2,,,0.9923,
+plate2,2026-10-02,F3,F,3,blank,32,blank,1,,,,0.1006,
+plate2,2026-10-02,F4,F,4,blank,32,blank,2,,,,0.1017,
+plate2,2026-10-02,F5,F,5,standard,S1,,1,,0,0,0.105,
+plate2,2026-10-02,F6,F,6,standard,S2,,1,,10,10,0.1659,
+plate2,2026-10-02,F7,F,7,standard,S3,,1,,20,20,0.2243,
+plate2,2026-10-02,F8,F,8,standard,S4,,1,,40,40,0.3477,
+plate2,2026-10-02,F9,F,9,standard,S5,,1,,60,60,0.4565,
+plate2,2026-10-02,F10,F,10,standard,S6,,1,,80,80,0.5455,
+plate2,2026-10-02,F11,F,11,standard,S7,,1,,100,100,0.7238,
+plate2,2026-10-02,F12,F,12,empty,,,,,,,0.086,
+plate2,2026-10-02,G1,G,1,empty,,,,,,,0.0867,
+plate2,2026-10-02,G2,G,2,empty,,,,,,,0.0873,
+plate2,2026-10-02,G3,G,3,empty,,,,,,,0.0868,
+plate2,2026-10-02,G4,G,4,empty,,,,,,,0.0873,
+plate2,2026-10-02,G5,G,5,empty,,,,,,,0.0865,
+plate2,2026-10-02,G6,G,6,empty,,,,,,,0.0886,
+plate2,2026-10-02,G7,G,7,empty,,,,,,,0.088,
+plate2,2026-10-02,G8,G,8,empty,,,,,,,0.0876,
+plate2,2026-10-02,G9,G,9,empty,,,,,,,0.0885,
+plate2,2026-10-02,G10,G,10,empty,,,,,,,0.0877,
+plate2,2026-10-02,G11,G,11,empty,,,,,,,0.0888,
+plate2,2026-10-02,G12,G,12,empty,,,,,,,0.0869,
+plate2,2026-10-02,H1,H,1,empty,,,,,,,0.0859,
+plate2,2026-10-02,H2,H,2,empty,,,,,,,0.0862,
+plate2,2026-10-02,H3,H,3,empty,,,,,,,0.087,
+plate2,2026-10-02,H4,H,4,empty,,,,,,,0.0868,
+plate2,2026-10-02,H5,H,5,empty,,,,,,,0.0864,
+plate2,2026-10-02,H6,H,6,empty,,,,,,,0.0899,
+plate2,2026-10-02,H7,H,7,empty,,,,,,,0.087,
+plate2,2026-10-02,H8,H,8,empty,,,,,,,0.0864,
+plate2,2026-10-02,H9,H,9,empty,,,,,,,0.0868,
+plate2,2026-10-02,H10,H,10,empty,,,,,,,0.0885,
+plate2,2026-10-02,H11,H,11,empty,,,,,,,0.0894,
+plate2,2026-10-02,H12,H,12,empty,,,,,,,0.087,

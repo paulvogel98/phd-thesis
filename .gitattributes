@@ -1,1 +1,2 @@
 *.ipynb filter=nbstrip
+*.npz binary
