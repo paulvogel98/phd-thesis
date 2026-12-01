@@ -1,0 +1,49 @@
+# Whitelist: ignore everything, then allow selected code files only.
+*
+!*/
+!.gitignore
+!.gitattributes
+!/README.md
+!tools/nbstrip.py
+
+# md_sim_aa_phytosterol-concentration-series
+!md_sim_aa_phytosterol-concentration-series/sterol_series_md.ipynb
+
+# md_sim_cg_cesa8
+!md_sim_cg_cesa8/md_analysis.ipynb
+!md_sim_cg_cesa8/md_analysis_pylipid.ipynb
+
+# protoxylem_phenotyping
+!protoxylem_phenotyping/plot_all_experiments.py
+!protoxylem_phenotyping/plot_pxp_analysis.ipynb
+!protoxylem_phenotyping/plot_root_length.ipynb
+!protoxylem_phenotyping/plot_srs.ipynb
+!protoxylem_phenotyping/srs_cell_wall_analysis/SRS_Lambda_Scan_ROI.ijm
+!protoxylem_phenotyping/sterol_quantification/sterol_quantification.ipynb
+!protoxylem_phenotyping/stitching/Root_Xylem_Onset.ijm
+!protoxylem_phenotyping/stitching/px_onset_analysis.ipynb
+
+# VND7_protoplasts
+!VND7_protoplasts/anepp/1_crop_GUVs.ijm
+!VND7_protoplasts/anepp/2_map_projection.ijm
+!VND7_protoplasts/anepp/3_GP_quantification.ijm
+!VND7_protoplasts/anepp/macro_test/make_test_spheres.py
+!VND7_protoplasts/anepp/plate5_gp.ipynb
+!VND7_protoplasts/anepp/protoplast_gp_maps.ipynb
+!VND7_protoplasts/plot_ctg.ipynb
+!VND7_protoplasts/proto_drug_exp/VND7_1b_Carve_Protoplasts.ijm
+!VND7_protoplasts/proto_drug_exp/scoring/export_results.py
+!VND7_protoplasts/proto_drug_exp/scoring/extract_features.py
+!VND7_protoplasts/proto_drug_exp/scoring/reset_review.py
+!VND7_protoplasts/proto_drug_exp/scoring/review_app.py
+!VND7_protoplasts/proto_drug_exp/scoring/summary_figures.ipynb
+!VND7_protoplasts/proto_drug_exp/scoring/vnd7_features.py
+!VND7_protoplasts/proto_drug_exp/scoring/vnd7_model.py
+!VND7_protoplasts/proto_drug_exp/scoring/vnd7_render.py
+
+# VND7_seedlings
+!VND7_seedlings/2026-10-02 VND7 CesA7-YFP/CSC_density_SMP_ThunderSTORM.ijm
+!VND7_seedlings/2026-10-02 VND7 CesA7-YFP/CSC_density_analysis.ipynb
+!VND7_seedlings/VND7xmCh-Tua5/MT_analysis.ipynb
+!VND7_seedlings/VND7xmCh-Tua5/imagej macro/MT_Band_Pattern_Analysis.ijm
+!VND7_seedlings/cellulose quantification/plot.ipynb
