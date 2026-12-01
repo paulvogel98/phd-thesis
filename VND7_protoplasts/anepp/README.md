@@ -61,7 +61,11 @@ Maximum-intensity projections of the three test stacks
 
 ![Max projections of the test stacks](macro_test/max_projections.png)
 
-testCross GP map (longitude × height, Fire LUT −0.6 to 0.6):
+testGP0 GP map (C1 = C2; longitude × height, Fire LUT −0.6 to 0.6):
+
+![testGP0 GP map](macro_test/GUV_maps/testGP0_s01_GUV01_s01_GUV01_GP.png)
+
+testCross GP map:
 
 ![testCross GP map](macro_test/GUV_maps/testCross_s01_GUV01_s01_GUV01_GP.png)
 
