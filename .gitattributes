@@ -1,2 +1,5 @@
 *.ipynb filter=nbstrip
 *.npz binary
+*.tif binary
+*.roi binary
+*.png binary

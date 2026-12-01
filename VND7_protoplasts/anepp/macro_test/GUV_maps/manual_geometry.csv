@@ -1,0 +1,4 @@
+guv_id,has_outer,has_inner,excluded_slices,decision,date
+testGP0_s01_GUV01_s01_GUV01,0,0,none,accepted,2026-11-22 12:42
+testCross_s01_GUV01_s01_GUV01,0,0,none,accepted,2026-11-22 12:43
+testChloro_s01_GUV01_s01_GUV01,0,0,none,accepted,2026-11-22 13:01

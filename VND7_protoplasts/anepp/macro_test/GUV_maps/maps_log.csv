@@ -1,0 +1,4 @@
+guv_id,composition,source_tif,xc_px,yc_px,zc_um,R_um,n_slices_used,first_slice,last_slice,z_top_um,z_bottom_um,lat_top_deg,lat_bottom_deg,surface_fraction_covered,mean_fit_residual_px,bg_I1_mean,bg_I2_mean,flag,manual_outer,manual_inner,excluded_slices,review_decision,outer_source,af_masked_fraction
+testGP0_s01_GUV01_s01_GUV01,testGP0,testGP0_s01_GUV01_s01_GUV01.tif,99.50,99.50,29.000,20.002,18,7,24,18.000,-18.000,64.14,-64.14,0.8999,0.050,5.00,5.00,OK,0,0,none,accepted,crop_roi,0.00000
+testCross_s01_GUV01_s01_GUV01,testCross,testCross_s01_GUV01_s01_GUV01.tif,99.50,99.50,29.000,20.003,18,7,24,18.000,-18.000,64.14,-64.14,0.8999,0.049,5.00,5.00,OK,0,0,none,accepted,crop_roi,0.00000
+testChloro_s01_GUV01_s01_GUV01,testChloro,testChloro_s01_GUV01_s01_GUV01.tif,96.50,95.50,29.000,20.001,18,7,24,18.000,-18.000,64.15,-64.15,0.8999,0.055,5.00,5.00,OK,0,0,none,accepted,crop_roi,0.08650

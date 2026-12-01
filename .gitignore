@@ -91,3 +91,7 @@
 !VND7_seedlings/VND7xmCh-Tua5/fluo_signal_MT.csv
 !VND7_seedlings/cellulose quantification/plate1_2026-09-28_long.csv
 !VND7_seedlings/cellulose quantification/plate2_2026-10-02_long.csv
+
+# VND7_protoplasts/anepp: pipeline README + synthetic test data and all macro outputs
+!VND7_protoplasts/anepp/README.md
+!VND7_protoplasts/anepp/macro_test/**

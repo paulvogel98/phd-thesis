@@ -1,0 +1,2 @@
+cell_id,condition,spot_type,spot_no,area_um2,eq_diameter_um,GP_mean,GP_int,dGP_to_cell_median,lon_deg,lat_deg,touches_band_edge,adjacent_to_af
+testCross_s01_GUV01_s01_GUV01,testCross,high,1,612.5817,27.9278,0.08294,0.10633,0.08294,180.50,-0.00,0,0

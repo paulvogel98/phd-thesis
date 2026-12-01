@@ -1,0 +1,4 @@
+guv_id,composition,lif_file,series_index,series_name,x_px,y_px,w_px,h_px,n_slices,pixel_um,zstep_um,note,roi_type,roi_x_px,roi_y_px,roi_w_px,roi_h_px,crop_margin_px
+testGP0_s01_GUV01_s01_GUV01,testGP0,testGP0_s01_GUV01.tif,1,testGP0_s01_GUV01.tif,0,0,196,197,30,0.284369,2.0,,freehand,13,14,168,168,15
+testCross_s01_GUV01_s01_GUV01,testCross,testCross_s01_GUV01.tif,1,testCross_s01_GUV01.tif,0,0,197,197,30,0.284369,2.0,,freehand,14,14,168,168,15
+testChloro_s01_GUV01_s01_GUV01,testChloro,testChloro_s01_GUV01.tif,1,testChloro_s01_GUV01.tif,3,4,190,190,30,0.284369,2.0,,freehand,18,19,160,160,15
