@@ -52,7 +52,14 @@ through macros 1–3 with default settings. All outputs are in `macro_test/`.
 The sphere fit returned R = 20.00 µm (true value 20 µm) and the correct centre for all three
 tests.
 
-![testCross preview](macro_test/preview_testCross.png)
+Maximum-intensity projections of the three test stacks
+(made with `macro_test/make_max_projections.py`):
+- The concentric rings are the individual 2 µm z-slices through the hollow sphere.
+- The cross lies on the side of the sphere, so in this projection it appears edge-on, as the
+  green sliver on the left.
+- The chloroplasts are bright only in C2.
+
+![Max projections of the test stacks](macro_test/max_projections.png)
 
 testCross GP map (longitude × height, Fire LUT −0.6 to 0.6):
 
