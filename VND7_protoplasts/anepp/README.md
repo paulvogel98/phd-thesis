@@ -7,7 +7,7 @@ Three Fiji macros measure the plasma-membrane (PM) GP of protoplasts from confoc
 ```
 
 The macros were adapted from a GUV pipeline, so "GUV" in file and folder names means
-"protoplast". The original GUV versions are kept in `_GUV_originals/`.
+"protoplast".
 
 The channels are C1 = 500–580 nm (ordered, I1), C2 = 620–750 nm (disordered, I2) and
 C3 = transmitted light.
@@ -35,7 +35,7 @@ over transmitted light. The macro saves that cell as a separate z-stack, plus th
 **3 · Quantify.** Calculates the GP statistics of each cell within the latitude band
 |lat| ≤ 60°, which excludes the flattened poles and the coverslip contact. Pixels are weighted
 by membrane area. The value used in the thesis is **`GP_mean`** in
-`GUV_GPstats/cell_summary.csv`, which `protoplast_gp_maps.ipynb` reads.
+`GUV_GPstats/cell_summary.csv`.
 
 ## Validation with synthetic protoplasts (`macro_test/`)
 
